@@ -51,5 +51,5 @@ func eatCookie(cookies:[Int]) -> Int {
 
 ![](https://raw.githubusercontent.com/baecheese/Algorism/master/*%20image%20resource/%5BDP%5D%20%EA%B3%BC%EC%9E%90%20%EB%A7%8E%EC%9D%B4%20%EB%A8%B9%EA%B8%B0.png)
 
-* 한 칸씩 가면서 *이전에 것들 중에 current보다 작은 것들 중 가장 큰 값* + 1 (current 포함)
+* 한 칸씩 가면서 *이전에 것들 중에 [current보다 맛이 작은 것들] 중에 [먹을 수 있는 최대 갯수가 가장 큰 값]* + 1 (current 포함)
 * 반드시 맨 처음은 가장 왼쪽부터 시작한다는 전제가 있었다.
